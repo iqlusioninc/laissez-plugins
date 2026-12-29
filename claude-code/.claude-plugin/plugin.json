@@ -1,0 +1,10 @@
+{
+  "name": "laissez",
+  "version": "0.1.0",
+  "description": "Have Claude Code defer commits with laissez git commit --defer so a person reviews the work and approves once on their phone.",
+  "author": {
+    "name": "Iqlusion"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://laissez.iqlusion.io/use-cases/agents/"
+}

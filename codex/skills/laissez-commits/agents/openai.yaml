@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laissez Commits"
+  short_description: "Defer agent commits for human phone signing"
+  default_prompt: "Use $laissez-commits to check Laissez setup and commit work with laissez git commit --defer."

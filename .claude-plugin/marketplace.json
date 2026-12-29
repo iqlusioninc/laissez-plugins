@@ -1,0 +1,12 @@
+{
+  "name": "laissez",
+  "description": "Laissez plugins for coding agents: agents commit, a person approves on their phone.",
+  "owner": { "name": "Iqlusion" },
+  "plugins": [
+    {
+      "name": "laissez",
+      "source": "./claude-code",
+      "description": "Have Claude Code defer commits with laissez git commit --defer so a person reviews the work and approves once on their phone."
+    }
+  ]
+}
